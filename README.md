@@ -71,7 +71,7 @@ These allow dynamic exploration of insights in real time.
 
 ---
 
-# 📖 **Storytelling From the Dataset (Business Insights)**
+# 📖 **Business Insights**
 
 The business performance for 2024–25 tells the story of consistent growth, shifting demand patterns, and strong regional contributions.
 
